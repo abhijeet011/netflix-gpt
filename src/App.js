@@ -1,7 +1,7 @@
-import './App.css';
+import Body from './components/Body';
 
 function App() {
-  return <div className="App">Namaste Everyone , Let's build Negtflix GPT</div>;
+  return <Body />;
 }
 
 export default App;
